@@ -7,7 +7,7 @@ Deploy the machine<br />
 ***Nmap Scan:***<br />
 ***Nmap -sV -sC -Pn <TARGET_IP>***<br />
 ***-sV : Version detection***<br />
-***-sV : Use Default Script***<br />
+***-sC : Use Default Script***<br />
 ***-Pn : Skip ping test***<br />
 ![2](https://user-images.githubusercontent.com/78845680/223888605-dea6fb17-8522-4a35-ae20-255ab04647be.PNG)<br />
 จากรูปจะเห็นว่ามี 2 port ที่เปิดอยู่<br />
